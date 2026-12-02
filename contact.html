@@ -252,7 +252,7 @@ body.light .vp{background:#fff;border-color:rgba(0,0,0,.08);}
 .badge.f{background:rgba(244,114,182,.15);color:#f472b6;}
 .badge.m{background:rgba(0,245,255,.1);color:var(--c);}
 body.light .badge.m{background:rgba(2,132,199,.1);}
-.vp-play{position:relative;z-index:1;width:26px;height:26px;border-radius:50%;border:1px solid var(--brd2);background:transparent;color:var(--t2);font-size:.55rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s;}
+.vp-play{position:relative;z-index:1;box-sizing:border-box;flex:none;font-family:system-ui,sans-serif;line-height:1;width:26px;height:26px;border-radius:50%;border:1px solid var(--brd2);background:transparent;color:var(--t2);font-size:.55rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s;}
 .vp-play:hover{border-color:var(--c2);color:var(--c2);transform:scale(1.15);}
 .vp-check{position:absolute;top:8px;right:8px;width:18px;height:18px;border-radius:50%;background:var(--c2);color:#020209;font-size:.55rem;font-weight:700;display:flex;align-items:center;justify-content:center;transform:scale(0);transition:transform .25s cubic-bezier(.34,1.56,.64,1);}
 .vp.selected .vp-check{transform:scale(1);}
@@ -491,14 +491,14 @@ try{if(localStorage.getItem('resonance_theme')==='light')document.body.classList
 <div class="page" id="main">
 
   <!-- HERO -->
-  <div class="hero">
+  <header class="hero">
     <div class="hero-badge">RESONANCE VOICE CLONING LAB</div>
     <h1>
       <span class="hl1">VOICE LAB</span>
       <span class="hl2">SYNTHESIZE ANYTHING</span>
     </h1>
     <p>Choose a voice, tune its character and watch your words light up as they're spoken — 45+ languages, right in your browser.</p>
-  </div>
+  </header>
 
   <main class="lab" id="lab">
 
@@ -1009,12 +1009,16 @@ document.getElementById('mob-btn').addEventListener('click',function(){document.
       card.setAttribute('role','radio');card.setAttribute('aria-label',v.name+', '+v.sub);
       card.style.setProperty('--c2',v.color);card.style.animationDelay=(i*.05)+'s';
       card.innerHTML='<div class="vp-check">✓</div><div class="vp-avatar">'+v.icon+'</div><div class="vp-name">'+v.name+'</div><div class="vp-sub">'+v.sub+'</div>'+
-        '<div class="vp-foot"><span class="badge '+(v.gender==='female'?'f">♀ FEMALE':'m">♂ MALE')+'</span><button class="vp-play" type="button" aria-label="Sample '+v.name+'">▶</button></div>';
+        '<div class="vp-foot"><span class="badge '+(v.gender==='female'?'f">♀ FEMALE':'m">♂ MALE')+'</span><span class="vp-play" aria-hidden="true" title="Play a sample">▶</span></div>';
+      card.setAttribute('aria-keyshortcuts','P');card.title='Press P to hear a sample';
       card.addEventListener('click',function(e){
         if(e.target.closest('.vp-play')){selectVoice(id);startRun(previewText(),{save:false});return;}
         selectVoice(id);
       });
-      card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();selectVoice(id);}});
+      card.addEventListener('keydown',function(e){
+        if(e.key==='Enter'||e.key===' '){e.preventDefault();selectVoice(id);}
+        else if((e.key==='p'||e.key==='P')&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();selectVoice(id);startRun(previewText(),{save:false});}
+      });
       if(!reduceMotion){
         card.addEventListener('pointermove',function(e){
           const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
