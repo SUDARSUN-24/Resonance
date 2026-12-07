@@ -90,10 +90,10 @@ Real-time speech synthesis with live controls:
   - **11 effects**: Robot, Deep, Chipmunk, Monster, Alien, Old Radio, Phone, Cathedral, Canyon Echo and Reverse, plus Original
   - **Fine-tune in 5 tabs**: pitch and speed (changed separately), **auto-tune** (snaps your pitch to a key and scale, from gentle to robotic), a 7-band **EQ curve you drag up and down**, 9 filter presets (phone, AM radio, megaphone, underwater, next room, podcast…), echo delay and repeats, reverb and room size, distortion, bit crush, robot ring-mod, chorus / flanger / vibrato / tremolo, compressor and volume
   - **Every control has a number box**, so you can type an exact value (it snaps to the control's range)
-  - ▶ **Preview** keeps up as you drag, **Before** plays the clip untouched, ✓ **Apply** bakes the sound in so you can stack effects, ↶ **Undo** steps back (5 steps)
+  - ▶ **Preview** keeps up as you drag, 🅰 **Before** plays the clip untouched, ✓ **Apply** bakes the sound in so you can stack effects, ↶ **Undo** steps back (5 steps)
   - **Select part of the clip** to preview just that part, keep it or delete it
-  - WAV download and saved versions, kept in this browser and shared with Voice Lab and Music Lab (**Edit in studio** opens any saved version again)
-- **Live mic**: every effect except Reverse works in real time (Deep, Chipmunk and Monster use a live pitch shifter), the studio's pitch, EQ, echo, reverb and character controls work live too, and **Record take** saves your transformed voice; **Edit in studio** sends the take to the Voice Studio
+  - ⬇ **Download** (WAV) and saved versions, kept in this browser and shared with Voice Lab and Music Lab (🎛 **Edit in studio** opens any saved version again)
+- **Live mic**: every effect except Reverse works in real time (Deep, Chipmunk and Monster use a live pitch shifter), the studio's pitch, EQ, echo, reverb and character controls work live too, and ⏺ **Record take** saves your transformed voice; 🎛 **Edit in studio** sends the take to the Voice Studio
 - **Private**: your recording is processed in the browser and never uploaded
 
 ### Music Lab (`/lab.html`)
@@ -105,7 +105,7 @@ Real-time speech synthesis with live controls:
 
 ### App, Speed & Polish
 - **Installable app (PWA)**: add Resonance to your home screen or desktop; pages keep working offline
-- **Performance mode**: heavy background effects switch to *lite* automatically on slower devices (or tap FX / LITE in the menu)
+- **Performance mode**: heavy background effects switch to *lite* automatically on slower devices (or tap the ✨ FX / ⚡ LITE (effects) button in the menu)
 - **Accessible**: keyboard focus outlines, screen-reader labels, skip link, readable contrast and reduced-motion support (see [Lighthouse scores](#performance--lighthouse))
 - **Link previews**: share any page and it shows a proper image and description
 
@@ -132,7 +132,7 @@ Real-time speech synthesis with live controls:
 - Your text and settings stay in this browser
 
 ### Dictation
-- The Voice Lab has a ** Dictate** button: speak instead of typing, then let any character say it back
+- The Voice Lab has a **🎙 Dictate** (microphone) button: speak instead of typing, then let any character say it back
 
 ### Owner Dashboard (`/admin.html`)
 - **Owner-only login**: one password stored as a Netlify environment variable, never in the code
@@ -144,7 +144,7 @@ Real-time speech synthesis with live controls:
 
 ### More
 - **Interactive home**: a voice orb you can talk through, typewriter headline, clickable world greetings, spotlight cards and scroll animations
-- **Voice archive**: search, mood filters and ♥ favorites, word-by-word captions, reactive visualizers and radio mode that plays every voice
+- **Voice archive**: search, mood filters and ♥ favorites, word-by-word captions, reactive visualizers and a 📻 **Radio mode** button that plays every voice
 - **Save requests**: Voice Lab submissions are stored in Netlify Blobs through a Netlify Function
 - **Futuristic UI**: Orbitron & Outfit fonts with a fully responsive layout
 
