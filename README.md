@@ -270,20 +270,15 @@ Anything that needs a real microphone or real voices (games, Voice DNA, dictatio
 
 ## What I learned
 
-> **Draft: rewrite this in your own words.** These are notes on the problems this project ran into, to help you remember them.
-
 - **Browser speech is different on every device.** The same text sounds different in Chrome, Edge and Safari, voices load late, and some never send word-boundary events. I learned to treat voices as "best available" and to design for fallbacks instead of one perfect voice.
 - **Not every language has spaces.** Thai and Japanese broke my word highlighting and scoring until I used `Intl.Segmenter` and scored those languages by characters instead of words.
 - **Free has real limits.** Live multiplayer would have needed constant polling, which could use up Netlify's free monthly credits and pause the site. Putting the whole challenge inside a link gave friends a head-to-head game with no server cost at all.
 - **Measure before optimising.** I assumed the animations made the phone score low. Profiling showed the real cause was the web-font requests on the first-paint path and a 1920-pixel background photo sent to phones.
 - **Accessibility is in the details.** Visible keyboard focus, reduced-motion support, and status messages that only announce real changes made more difference than any single big feature.
 - **Testing browser code without a browser.** Running the page scripts inside Node's `vm` module let me unit-test challenge links, progress saving and phrase rules quickly, and headless browser checks covered the rest.
-
-<!-- Draft notes for this section, not yet in my own words. Rewrite them and move them above, or delete them.
 - **Read the library's code when it hangs.** The HD voice never finished its last sentence. The library's sentence splitter waits for more text unless it is closed, and it never closed it, so I pass it a splitter I close myself.
 - **Check claims before writing them.** "Works offline" and the download size were guesses until I tested with the internet blocked and measured the files (115 MB, not the 92 MB of the model alone).
 - **Time comes from the audio clock.** Timers drift and the microphone starts late, so the Music Lab schedules every sound on the audio clock and lines up each take using the time of its first sample.
--->
 
 ---
 
