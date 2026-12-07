@@ -1,33 +1,33 @@
 <div align="center">
 
-# 🎙️ RESONANCE
+# RESONANCE
 
-### ✨ AI Audio Studio — Text-to-Speech in Your Browser ✨
+### AI audio studio: text-to-speech in your browser
 
-Type any text, pick a voice, set the mood, and hear it come alive instantly. 🔊
+Type any text, pick a voice, set the mood, and hear it come alive instantly.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
-**[▶ Open the live site](https://resonancesun.netlify.app)**
+**[Open the live site](https://resonancesun.netlify.app)**
 
-[📸 Screenshots](#-screenshots) • [🚀 Features](#-features) • [🧠 How it works](#-how-it-works) • [⚡ Performance](#-performance--lighthouse) • [💡 What I learned](#-what-i-learned) • [⚙️ Getting Started](#️-getting-started) • [🔌 API](#-api)
+[Screenshots](#screenshots) • [Features](#features) • [How it works](#how-it-works) • [Performance](#performance--lighthouse) • [What I learned](#what-i-learned) • [Getting Started](#getting-started) • [API](#api)
 
 </div>
 
 ---
 
-## 📖 About
+## About
 
-**RESONANCE** is a futuristic voice studio that runs in the browser. Type any text, choose a voice character, language, emotion, speed and pitch, and hear it spoken in real time using the **Web Speech API**. It also reads whole documents aloud, performs multi-voice stories, measures and reshapes your own voice, makes beats you can sing over in the Music Lab, and turns speaking into games: tongue twisters, a world tour of languages and Thai phrase practice, with a leaderboard and challenge links you can send to a friend. 😎
+**RESONANCE** is a futuristic voice studio that runs in the browser. Type any text, choose a voice character, language, emotion, speed and pitch, and hear it spoken in real time using the **Web Speech API**. It also reads whole documents aloud, performs multi-voice stories, measures and reshapes your own voice, makes beats you can sing over in the Music Lab, and turns speaking into games: tongue twisters, a world tour of languages and Thai phrase practice, with a leaderboard and challenge links you can send to a friend.
 
 Everything is built with plain HTML, CSS and JavaScript, no framework and no paid services: browser APIs do the audio (plus an optional open-source HD voice that runs on your own device), and a few small Netlify Functions handle the leaderboard and the owner dashboard.
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 | | |
 | --- | --- |
@@ -44,132 +44,132 @@ Everything is built with plain HTML, CSS and JavaScript, no framework and no pai
 
 ---
 
-## 🚀 Features
+## Features
 
-### 🎛️ Voice Lab
+### Voice Lab
 Real-time speech synthesis with live controls:
 
 | Option | Choices |
 | --- | --- |
-| 🗣️ **Voice characters** | Nova, Aria‑7, Anchor, Deep, Zen, Hype, Shadow — each with its own color theme |
-| 🚻 **Gender** | Male, Female |
-| 🌍 **Languages** | 45+ built in (Thai, Japanese, Korean, Chinese, Hindi, Sinhala, Tamil, Arabic, Spanish, French, German and more), plus every extra language your device has voices for |
-| 🔍 **Auto-detect** | Type in Thai, Japanese, Korean, Arabic, Hindi, Russian and other scripts and the language switches automatically |
-| 🎧 **Device voice picker** | Picks the best natural voice for the character's gender automatically, or choose any installed voice yourself |
-| 🎭 **Emotions** | Neutral, Calm, Energetic, Formal, Dramatic, Mysterious |
-| 🎚️ **Fine-tuning** | Speed, pitch and volume sliders |
-| ✨ **HD voice** *(beta, English)* | 9 natural neural voices (Kokoro, open source) that run on your device instead of the browser's voices. Off until you switch it on: about 115 MB downloads once, then it works offline |
+| **Voice characters** | Nova, Aria‑7, Anchor, Deep, Zen, Hype, Shadow, each with its own color theme |
+| **Gender** | Male, Female |
+| **Languages** | 45+ built in (Thai, Japanese, Korean, Chinese, Hindi, Sinhala, Tamil, Arabic, Spanish, French, German and more), plus every extra language your device has voices for |
+| **Auto-detect** | Type in Thai, Japanese, Korean, Arabic, Hindi, Russian and other scripts and the language switches automatically |
+| **Device voice picker** | Picks the best natural voice for the character's gender automatically, or choose any installed voice yourself |
+| **Emotions** | Neutral, Calm, Energetic, Formal, Dramatic, Mysterious |
+| **Fine-tuning** | Speed, pitch and volume sliders |
+| **HD voice** *(beta, English)* | 9 natural neural voices (Kokoro, open source) that run on your device instead of the browser's voices. Off until you switch it on: about 115 MB downloads once, then it works offline |
 
-### 🌟 Live Stage
-- 🔮 **Animated visualizer** — a glowing orb and waveform that pulse with every spoken word
-- 📝 **Live captions** — each word lights up as it's spoken, with a progress bar and timer
-- ⏯️ **Pause, resume and stop** — plus `Ctrl + Enter` to generate and `Esc` to stop
-- ✍️ **Script templates** — greeting, headline, story, trailer, ad and *Surprise me*
-- 🕘 **Recent takes** — replay your last 8 generations with their exact settings
-- 🔗 **Share a take** — copy a link that opens the lab with your voice, settings and text
-- 🎛 **HD takes to the studio** — an HD take can be downloaded as a WAV or opened in the My Voice studio to add effects
+### Live Stage
+- **Animated visualizer**: a glowing orb and waveform that pulse with every spoken word
+- **Live captions**: each word lights up as it's spoken, with a progress bar and timer
+- **Pause, resume and stop**: plus `Ctrl + Enter` to generate and `Esc` to stop
+- **Script templates**: greeting, headline, story, trailer, ad and *Surprise me*
+- **Recent takes**: replay your last 8 generations with their exact settings
+- **Share a take**: copy a link that opens the lab with your voice, settings and text
+- **HD takes to the studio**: an HD take can be downloaded as a WAV or opened in the My Voice studio to add effects
 
-### 🧬 My Voice — Clone Studio
-- 🎙️ **Record or upload** — up to 15 seconds from your mic (with a line to read aloud) or any audio file
-- 🧬 **Voice DNA** — measures your pitch, range, pace, energy and brightness, drawn as a radar chart
-- 🏆 **Voice twin** — ranks how closely you match each of the 7 Resonance characters
-- 🗣️ **Speak as me** — tunes a browser voice to your pitch and pace so it can say anything you type
-- 🎛️ **Voice Studio** — its own recorder (up to a minute, no script) or any uploaded audio file, separate from the Voice DNA recording
+### My Voice: Clone Studio
+- **Record or upload**: up to 15 seconds from your mic (with a line to read aloud) or any audio file
+- **Voice DNA**: measures your pitch, range, pace, energy and brightness, drawn as a radar chart
+- **Voice twin**: ranks how closely you match each of the 7 Resonance characters
+- **Speak as me**: tunes a browser voice to your pitch and pace so it can say anything you type
+- **Voice Studio**: its own recorder (up to a minute, no script) or any uploaded audio file, separate from the Voice DNA recording
   - **11 effects**: Robot, Deep, Chipmunk, Monster, Alien, Old Radio, Phone, Cathedral, Canyon Echo and Reverse, plus Original
   - **Fine-tune in 5 tabs**: pitch and speed (changed separately), **auto-tune** (snaps your pitch to a key and scale, from gentle to robotic), a 7-band **EQ curve you drag up and down**, 9 filter presets (phone, AM radio, megaphone, underwater, next room, podcast…), echo delay and repeats, reverb and room size, distortion, bit crush, robot ring-mod, chorus / flanger / vibrato / tremolo, compressor and volume
   - **Every control has a number box**, so you can type an exact value (it snaps to the control's range)
-  - ▶ **Preview** keeps up as you drag, 🅰 **Before** plays the clip untouched, ✓ **Apply** bakes the sound in so you can stack effects, ↶ **Undo** steps back (5 steps)
-  - ✂ **Select part of the clip** to preview just that part, keep it or delete it
-  - ⬇ WAV download and 💾 saved versions, kept in this browser and shared with Voice Lab and Music Lab (🎛 **Edit in studio** opens any saved version again)
-- 🎧 **Live mic** — every effect except Reverse works in real time (Deep, Chipmunk and Monster use a live pitch shifter), the studio's pitch, EQ, echo, reverb and character controls work live too, and ⏺ **Record take** saves your transformed voice; 🎛 **Edit in studio** sends the take to the Voice Studio
-- 🔒 **Private** — your recording is processed in the browser and never uploaded
+  - ▶ **Preview** keeps up as you drag, **Before** plays the clip untouched, ✓ **Apply** bakes the sound in so you can stack effects, ↶ **Undo** steps back (5 steps)
+  - **Select part of the clip** to preview just that part, keep it or delete it
+  - WAV download and saved versions, kept in this browser and shared with Voice Lab and Music Lab (**Edit in studio** opens any saved version again)
+- **Live mic**: every effect except Reverse works in real time (Deep, Chipmunk and Monster use a live pitch shifter), the studio's pitch, EQ, echo, reverb and character controls work live too, and **Record take** saves your transformed voice; **Edit in studio** sends the take to the Voice Studio
+- **Private**: your recording is processed in the browser and never uploaded
 
-### 🥁 Music Lab (`/lab.html`)
-- 🥁 **Beat maker** — a 16-step drum machine (kick, snare, clap, hi-hat, open hat, tom) with 6 presets, tempo 60–180 BPM, swing and a song length of 1–16 bars
-- 🎹 **Chords** — pick a key, major or minor, and a progression (pop, sad, doo-wop, epic, jazz…), played as pad, keys or pluck, with an optional bass line
-- 🎙️ **4 voice tracks** — record in time after a one-bar count-in, or bring in any saved version or audio file; each track has volume, pan, mute, solo, a start bar and a nudge in milliseconds
-- ⬇ **Mix down** — download the song as a WAV or save it to your library, and send any track to the My Voice studio
-- 🔒 Everything is made in the browser; recordings are never uploaded
+### Music Lab (`/lab.html`)
+- **Beat maker**: a 16-step drum machine (kick, snare, clap, hi-hat, open hat, tom) with 6 presets, tempo 60–180 BPM, swing and a song length of 1–16 bars
+- **Chords**: pick a key, major or minor, and a progression (pop, sad, doo-wop, epic, jazz…), played as pad, keys or pluck, with an optional bass line
+- **4 voice tracks**: record in time after a one-bar count-in, or bring in any saved version or audio file; each track has volume, pan, mute, solo, a start bar and a nudge in milliseconds
+- **Mix down**: download the song as a WAV or save it to your library, and send any track to the My Voice studio
+- Everything is made in the browser; recordings are never uploaded
 
-### 📲 App, Speed & Polish
-- 📲 **Installable app (PWA)** — add Resonance to your home screen or desktop; pages keep working offline
-- ⚡ **Performance mode** — heavy background effects switch to *lite* automatically on slower devices (or tap ✨ FX / ⚡ LITE in the menu)
-- ♿ **Accessible** — keyboard focus outlines, screen-reader labels, skip link, readable contrast and reduced-motion support (see [Lighthouse scores](#-performance--lighthouse))
-- 🔗 **Link previews** — share any page and it shows a proper image and description
+### App, Speed & Polish
+- **Installable app (PWA)**: add Resonance to your home screen or desktop; pages keep working offline
+- **Performance mode**: heavy background effects switch to *lite* automatically on slower devices (or tap FX / LITE in the menu)
+- **Accessible**: keyboard focus outlines, screen-reader labels, skip link, readable contrast and reduced-motion support (see [Lighthouse scores](#performance--lighthouse))
+- **Link previews**: share any page and it shows a proper image and description
 
-### 🎭 Story Studio (`/story.html`)
-- ✍️ **Write any script**: `NOVA: Hello!`, `DEEP (dramatic): In a world...`, `[pause 2]`, `# Scene title`. Use any character names you like
-- 🎬 **Auto-casting**: every character gets a voice (change it anytime), plus 6 ready-made stories
-- 🗣️ **Live performance**: talking avatars, a speech bubble that follows the speaker, word-by-word captions, moods, speed control
-- ⏯️ **Scene list**: tap any line to start from there · 🔗 share links · ⬇ download the script
+### Story Studio (`/story.html`)
+- **Write any script**: `NOVA: Hello!`, `DEEP (dramatic): In a world...`, `[pause 2]`, `# Scene title`. Use any character names you like
+- **Auto-casting**: every character gets a voice (change it anytime), plus 6 ready-made stories
+- **Live performance**: talking avatars, a speech bubble that follows the speaker, word-by-word captions, moods, speed control
+- **Scene list**: tap any line to start from there · share links · download the script
 
-### 🎮 Play: Speak to Win (`/play.html`)
-- 👅 **Tongue Twister**: 5 rounds in Easy / Medium / Hard, scored on accuracy and speed with live word-by-word feedback
-- 🌍 **World Tour**: hear a phrase in one of 14 languages, say it back, get scored on pronunciation
-- 🗣️ **Language Practice**: 64 everyday Thai phrases in 8 topics (greetings, food, shopping, getting around…). Each phrase plays first, with a pronunciation guide, a slower replay and the meaning; say it back and it's scored like World Tour. Choose the ครับ (khrap) or ค่ะ (kha) polite ending. Your best score per phrase is saved in the browser, topics show what you've mastered, and you can replay just the tricky ones. More languages can be added in `phrases.js`
-- ⚔️ **Pass & play**: two players, one device. Take turns on the same tongue twisters, hand the phone over between turns, and see round-by-round scores on the winner screen (stays on the device, not sent to the leaderboard)
-- 🔗 **Challenge a friend**: after a solo tongue twister game, get a link with your name, your five twisters and your scores. Your friend plays the same twisters and sees a head-to-head result, then can challenge you back. No account or server needed: everything is in the link
-- 🏆 **Live leaderboard**: all-time and weekly boards, with medals, confetti and share-your-score
-- 🎙️ Uses your browser's speech recognition (Chrome, Edge or Safari)
+### Play: Speak to Win (`/play.html`)
+- **Tongue Twister**: 5 rounds in Easy / Medium / Hard, scored on accuracy and speed with live word-by-word feedback
+- **World Tour**: hear a phrase in one of 14 languages, say it back, get scored on pronunciation
+- **Language Practice**: 64 everyday Thai phrases in 8 topics (greetings, food, shopping, getting around…). Each phrase plays first, with a pronunciation guide, a slower replay and the meaning; say it back and it's scored like World Tour. Choose the ครับ (khrap) or ค่ะ (kha) polite ending. Your best score per phrase is saved in the browser, topics show what you've mastered, and you can replay just the tricky ones. More languages can be added in `phrases.js`
+- **Pass & play**: two players, one device. Take turns on the same tongue twisters, hand the phone over between turns, and see round-by-round scores on the winner screen (stays on the device, not sent to the leaderboard)
+- **Challenge a friend**: after a solo tongue twister game, get a link with your name, your five twisters and your scores. Your friend plays the same twisters and sees a head-to-head result, then can challenge you back. No account or server needed: everything is in the link
+- **Live leaderboard**: all-time and weekly boards, with medals, confetti and share-your-score
+- Uses your browser's speech recognition (Chrome, Edge or Safari)
 
-### 📖 Reader (`/read.html`)
-- 📄 **Any text**: paste it, type it, or open / drop a `.txt` file (UTF-8, UTF-16 or Windows-1252, up to 50,000 characters, about an hour of listening)
-- 🌍 **Language, voice and speed**: auto-detects the script (Thai, Japanese, Arabic…) or pick any language your device has a voice for
-- ✨ **Live word highlighting** that follows along and scrolls with the voice, including languages without spaces such as Thai and Japanese
-- ⏯️ **Play, pause, resume and stop**; click any word (or put your cursor in the text) to start from there
-- 🔒 Your text and settings stay in this browser
+### Reader (`/read.html`)
+- **Any text**: paste it, type it, or open / drop a `.txt` file (UTF-8, UTF-16 or Windows-1252, up to 50,000 characters, about an hour of listening)
+- **Language, voice and speed**: auto-detects the script (Thai, Japanese, Arabic…) or pick any language your device has a voice for
+- **Live word highlighting** that follows along and scrolls with the voice, including languages without spaces such as Thai and Japanese
+- **Play, pause, resume and stop**; click any word (or put your cursor in the text) to start from there
+- Your text and settings stay in this browser
 
-### 🎙️ Dictation
-- The Voice Lab has a **🎙️ Dictate** button: speak instead of typing, then let any character say it back
+### Dictation
+- The Voice Lab has a ** Dictate** button: speak instead of typing, then let any character say it back
 
-### 🔐 Owner Dashboard (`/admin.html`)
-- 🔑 **Owner-only login** — one password stored as a Netlify environment variable, never in the code
-- 📊 **Live stats** — generations, page views, Voice DNA scans and producers, with ▲▼ vs the previous period
-- 📈 **Charts** — daily generations & views, top voices, languages, emotions, pages, voice twins and visitor countries
-- 🎮 **Play & leaderboard**: games and stories counted; remove rude names or suspicious scores in one click
-- 🗂️ **Requests table** — search, filter, sort, expand, **▶ replay in the original voice**, delete, export to CSV
-- 🕵️ **Privacy-friendly** — page views are anonymous counts; IPs are never stored (only a salted hash for rate limits)
+### Owner Dashboard (`/admin.html`)
+- **Owner-only login**: one password stored as a Netlify environment variable, never in the code
+- **Live stats**: generations, page views, Voice DNA scans and producers, with ▲▼ vs the previous period
+- **Charts**: daily generations & views, top voices, languages, emotions, pages, voice twins and visitor countries
+- **Play & leaderboard**: games and stories counted; remove rude names or suspicious scores in one click
+- **Requests table**: search, filter, sort, expand, **▶ replay in the original voice**, delete, export to CSV
+- **Privacy-friendly**: page views are anonymous counts; IPs are never stored (only a salted hash for rate limits)
 
-### 🎵 More
-- 🏠 **Interactive home** — a voice orb you can talk through, typewriter headline, clickable world greetings, spotlight cards and scroll animations
-- 🎧 **Voice archive** — search, mood filters and ♥ favorites, word-by-word captions, reactive visualizers and 📻 radio mode that plays every voice
-- 💾 **Save requests** — Voice Lab submissions are stored in Netlify Blobs through a Netlify Function
-- 🌌 **Futuristic UI** — Orbitron & Outfit fonts with a fully responsive layout
+### More
+- **Interactive home**: a voice orb you can talk through, typewriter headline, clickable world greetings, spotlight cards and scroll animations
+- **Voice archive**: search, mood filters and ♥ favorites, word-by-word captions, reactive visualizers and radio mode that plays every voice
+- **Save requests**: Voice Lab submissions are stored in Netlify Blobs through a Netlify Function
+- **Futuristic UI**: Orbitron & Outfit fonts with a fully responsive layout
 
 ---
 
-## 📄 Pages
+## Pages
 
 | File | Page | Description |
 | --- | --- | --- |
-| 🏠 `index.html` | Studio | Interactive home: try any voice on the orbiting voice ring, click greetings in 22 languages |
-| 🎧 `services.html` | Tracks | Voice archive with search, filters, favorites, live captions and radio mode |
-| 🎭 `story.html` | Story | Multi-voice story and podcast performer |
-| 🎮 `play.html` | Play | Tongue Twister, World Tour, Language Practice, pass & play and challenge links + leaderboard |
-| 🧬 `clone.html` | My Voice | Record your voice, see your Voice DNA, hear a clone of you, and shape any clip in the Voice Studio (effects, EQ curve, filters, echo, reverb, apply and undo) |
-| 🎙️ `contact.html` | Voice Lab | Text-to-speech generator with an optional on-device HD voice, and request form |
-| 🥁 `lab.html` | Music Lab | Drum machine, chords and four voice tracks, mixed down to a WAV |
-| 📖 `read.html` | Reader | Read any pasted text or .txt file aloud with live word highlighting |
+| `index.html` | Studio | Interactive home: try any voice on the orbiting voice ring, click greetings in 22 languages |
+| `services.html` | Tracks | Voice archive with search, filters, favorites, live captions and radio mode |
+| `story.html` | Story | Multi-voice story and podcast performer |
+| `play.html` | Play | Tongue Twister, World Tour, Language Practice, pass & play and challenge links + leaderboard |
+| `clone.html` | My Voice | Record your voice, see your Voice DNA, hear a clone of you, and shape any clip in the Voice Studio (effects, EQ curve, filters, echo, reverb, apply and undo) |
+| `contact.html` | Voice Lab | Text-to-speech generator with an optional on-device HD voice, and request form |
+| `lab.html` | Music Lab | Drum machine, chords and four voice tracks, mixed down to a WAV |
+| `read.html` | Reader | Read any pasted text or .txt file aloud with live word highlighting |
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 | --- | --- |
-| 🎨 Frontend | HTML5, CSS3, vanilla JavaScript (no framework, no build step), Canvas 2D |
-| 🔊 Audio | Web Speech API (`speechSynthesis` and `SpeechRecognition`), Web Audio API (incl. AudioWorklet), MediaRecorder · optional HD voice: [Kokoro](https://github.com/hexgrad/kokoro) via `kokoro-js` in a Web Worker |
-| 🌏 Text | `Intl.Segmenter` for languages without spaces (Thai, Japanese, Chinese) |
-| 📴 Offline | Service worker, web app manifest |
-| ⚙️ Backend | Netlify Functions (Node.js) |
-| 🗄️ Storage | Netlify Blobs · `localStorage` for progress · IndexedDB for saved voice versions |
-| 🔐 Admin | Password login, signed HttpOnly session cookie, lockout after 5 tries |
-| 🧪 Testing | Node's built-in test runner (`node --test`), Lighthouse |
-| ☁️ Hosting | Netlify free plan |
+| Frontend | HTML5, CSS3, vanilla JavaScript (no framework, no build step), Canvas 2D |
+| Audio | Web Speech API (`speechSynthesis` and `SpeechRecognition`), Web Audio API (incl. AudioWorklet), MediaRecorder · optional HD voice: [Kokoro](https://github.com/hexgrad/kokoro) via `kokoro-js` in a Web Worker |
+| Text | `Intl.Segmenter` for languages without spaces (Thai, Japanese, Chinese) |
+| Offline | Service worker, web app manifest |
+| Backend | Netlify Functions (Node.js) |
+| Storage | Netlify Blobs · `localStorage` for progress · IndexedDB for saved voice versions |
+| Admin | Password login, signed HttpOnly session cookie, lockout after 5 tries |
+| Testing | Node's built-in test runner (`node --test`), Lighthouse |
+| Hosting | Netlify free plan |
 
 ---
 
-## 🧠 How it works
+## How it works
 
 ```mermaid
 flowchart LR
@@ -197,50 +197,50 @@ flowchart LR
 
 ---
 
-## ⚡ Performance & Lighthouse
+## Performance & Lighthouse
 
 Lighthouse performance scores before and after the speed work (October 2026):
 
-| Page | 📱 Mobile | 🖥️ Desktop | Accessibility | Best practices | SEO |
+| Page | Mobile | Desktop | Accessibility | Best practices | SEO |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| 🏠 Studio | 80 → **88** | 97 → **98** | 100 | 100 | 100 |
-| 🎧 Voice Tracks | 88 → **92** | 98 → **98** | 100 | 100 | 100 |
-| 🎙️ Voice Lab | 82 → **87** | 97 → **97** | 100 | 100 | 100 |
-| 🧬 My Voice | 84 → **92** | 97 → **97** | 100 | 100 | 100 |
-| 🎭 Story Studio | 86 → **91** | 98 → **98** | 100 | 100 | 100 |
-| 🎮 Play | 84 → **88** | 98 → **98** | 100 | 100* | 100 |
-| 📖 Reader *(new)* | **92** | **98** | 100 | 100 | 100 |
-| 🛰️ 404 page | 86 → **93** | 99 → **99** | 100 | 100 | 63† |
-| 🔐 Owner dashboard | 91 → **90** | 99 → **99** | 96 → **100** | 100* | 63† |
+| Studio | 80 → **88** | 97 → **98** | 100 | 100 | 100 |
+| Voice Tracks | 88 → **92** | 98 → **98** | 100 | 100 | 100 |
+| Voice Lab | 82 → **87** | 97 → **97** | 100 | 100 | 100 |
+| My Voice | 84 → **92** | 97 → **97** | 100 | 100 | 100 |
+| Story Studio | 86 → **91** | 98 → **98** | 100 | 100 | 100 |
+| Play | 84 → **88** | 98 → **98** | 100 | 100* | 100 |
+| Reader *(new)* | **92** | **98** | 100 | 100 | 100 |
+| 404 page | 86 → **93** | 99 → **99** | 100 | 100 | 63† |
+| Owner dashboard | 91 → **90** | 99 → **99** | 96 → **100** | 100* | 63† |
 
 <sub>Lighthouse 12.6.1, median of 3 runs per page, with its default simulated slow-4G phone and desktop settings. "Before" is the `main` branch and "after" is this version, both measured on the same machine; the live site measured the same as "before" (Studio: 79 on mobile).<br>
 \* 96 when tested locally only because the leaderboard and login API don't exist on a local server; 100 on the live site.<br>
 † These pages are deliberately hidden from search engines (`noindex`), which Lighthouse counts against SEO.</sub>
 
 **What changed:**
-- 🔤 **Fonts after the first frame.** Lighthouse put the Google Fonts requests on the first-paint path. They now load straight after the first frame, and text shows at once in a fallback font (it did already, with `display=swap`).
-- 🖼️ **Smaller background on phones.** Phones got the same 1920-pixel background photo as desktops (60–245 KB). They now get a 600×1200 crop of it (20–48 KB), which looks the same behind the dark overlay.
-- 📐 **No jumping on Play.** Adding the daily challenge card made the Play page jump as it loaded: the browser drew the page before its small shared scripts had arrived, then the card filled in and pushed everything down (layout shift 0.19, desktop score down to 90). Those scripts now load first, so the page is complete when it appears.
-- ♿ **Dashboard.** The chart tooltip repeats values that are already printed and in the data table, so it's now hidden from screen readers instead of being an unnamed tooltip.
+- **Fonts after the first frame.** Lighthouse put the Google Fonts requests on the first-paint path. They now load straight after the first frame, and text shows at once in a fallback font (it did already, with `display=swap`).
+- **Smaller background on phones.** Phones got the same 1920-pixel background photo as desktops (60–245 KB). They now get a 600×1200 crop of it (20–48 KB), which looks the same behind the dark overlay.
+- **No jumping on Play.** Adding the daily challenge card made the Play page jump as it loaded: the browser drew the page before its small shared scripts had arrived, then the card filled in and pushed everything down (layout shift 0.19, desktop score down to 90). Those scripts now load first, so the page is complete when it appears.
+- **Dashboard.** The chart tooltip repeats values that are already printed and in the data table, so it's now hidden from screen readers instead of being an unnamed tooltip.
 
 Phone scores are lower than desktop because Lighthouse simulates a mid-range phone on slow 4G. Most of the remaining time goes on laying out and drawing the richly styled first screen, and the design is kept as it is. Devices that struggle switch to lite effects automatically.
 
 **After the Music Lab and HD voice update (26 October 2026):**
 
-| Page | 📱 Mobile | 🖥️ Desktop | Accessibility | Best practices | SEO |
+| Page | Mobile | Desktop | Accessibility | Best practices | SEO |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| 🎙️ Voice Lab | 86 → **86** | **99** | 100 | 96* | 100 |
-| 🧬 My Voice | 87 → **85** | **98** | 100 | 96* | 100 |
-| 🥁 Music Lab *(new)* | **89** | **98** | 100 | 96* | 100 |
+| Voice Lab | 86 → **86** | **99** | 100 | 96* | 100 |
+| My Voice | 87 → **85** | **98** | 100 | 96* | 100 |
+| Music Lab *(new)* | **89** | **98** | 100 | 96* | 100 |
 
 <sub>Same Lighthouse settings. "Before" is the previous version and "after" is this one, run one after the other on the same machine on the same day (median of 3; Music Lab mobile median of 5). Desktop is this version only, measured once (median of 3) earlier that day. This machine scored a few points lower that day than in the table above, so compare within a table, not across them. My Voice's 2-point drop is inside the run-to-run spread (84–87). The HD voice model only downloads when you switch it on, so it doesn't affect these scores.<br>
 \* The only failing check is the visit counter's API, which doesn't exist on a local server, so this should be 100 on the live site. It hasn't been measured there yet.</sub>
 
-- 📐 **No jumping on phones.** On a phone the Music Lab's play controls moved down by 32 pixels when the web font arrived, because the wider letters pushed the metronome switch onto a new line (layout shift 0.10). On phones each control now has its own line, so the font can't change the wrapping (layout shift 0.01).
+- **No jumping on phones.** On a phone the Music Lab's play controls moved down by 32 pixels when the web font arrived, because the wider letters pushed the metronome switch onto a new line (layout shift 0.10). On phones each control now has its own line, so the font can't change the wrapping (layout shift 0.01).
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ```bash
 npm install
@@ -256,9 +256,9 @@ Anything that needs a real microphone or real voices (games, Voice DNA, dictatio
 
 ---
 
-## 💡 What I learned
+## What I learned
 
-> ✏️ **Draft — rewrite this in your own words.** These are notes on the problems this project ran into, to help you remember them.
+> **Draft: rewrite this in your own words.** These are notes on the problems this project ran into, to help you remember them.
 
 - **Browser speech is different on every device.** The same text sounds different in Chrome, Edge and Safari, voices load late, and some never send word-boundary events. I learned to treat voices as "best available" and to design for fallbacks instead of one perfect voice.
 - **Not every language has spaces.** Thai and Japanese broke my word highlighting and scoring until I used `Intl.Segmenter` and scored those languages by characters instead of words.
@@ -275,52 +275,52 @@ Anything that needs a real microphone or real voices (games, Voice DNA, dictatio
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 resonance/
-├── index.html          # 🏠 Home / Studio
-├── services.html       # 🎧 Voice Tracks
-├── contact.html        # 🎙️ Voice Lab
-├── read.html           # 📖 Reader (read any text aloud)
-├── clone.html          # 🧬 My Voice (clone studio)
-├── lab.html            # 🥁 Music Lab (beats, chords, voice tracks)
-├── story.html          # 🎭 Story Studio
-├── play.html           # 🎮 Speak to Win challenges
-├── phrases.js          # 🗣️ Language Practice phrase lists (Thai)
-├── challenge.js        # 🔗 Challenge-a-friend links (no backend)
-├── voicestore.js       # 💾 Saved voice versions (IndexedDB), shared by My Voice, Voice Lab and Music Lab
-├── hd-worker.js        # ✨ Runs the HD voice off the main thread
-├── 404.html            # 🛰️ Custom "signal lost" page
-├── manifest.webmanifest# 📲 App manifest (name, icons, shortcuts)
-├── sw.js               # 📴 Service worker (offline cache)
-├── netlify.toml        # ☁️ Netlify headers and redirects
-├── favicon.svg         # 🎨 App icon (vector)
-├── icons/              # 🎨 PNG app icons
-├── og-image.png        # 🔗 Link-preview image
+├── index.html          # Home / Studio
+├── services.html       # Voice Tracks
+├── contact.html        # Voice Lab
+├── read.html           # Reader (read any text aloud)
+├── clone.html          # My Voice (clone studio)
+├── lab.html            # Music Lab (beats, chords, voice tracks)
+├── story.html          # Story Studio
+├── play.html           # Speak to Win challenges
+├── phrases.js          # Language Practice phrase lists (Thai)
+├── challenge.js        # Challenge-a-friend links (no backend)
+├── voicestore.js       # Saved voice versions (IndexedDB), shared by My Voice, Voice Lab and Music Lab
+├── hd-worker.js        # Runs the HD voice off the main thread
+├── 404.html            # Custom "signal lost" page
+├── manifest.webmanifest# App manifest (name, icons, shortcuts)
+├── sw.js               # Service worker (offline cache)
+├── netlify.toml        # Netlify headers and redirects
+├── favicon.svg         # App icon (vector)
+├── icons/              # PNG app icons
+├── og-image.png        # Link-preview image
 ├── robots.txt / sitemap.xml
-├── admin.html          # 🔐 Owner dashboard (Netlify backend)
-├── netlify/functions/  # ⚙️ API: requests, track, auth, admin
-├── netlify/lib/        # ⚙️ Shared helpers (storage, auth)
-└── package.json        # 📦 Backend dependency (@netlify/blobs)
+├── admin.html          # Owner dashboard (Netlify backend)
+├── netlify/functions/  # API: requests, track, auth, admin
+├── netlify/lib/        # Shared helpers (storage, auth)
+└── package.json        # Backend dependency (@netlify/blobs)
 ```
 
 ---
 
-## ⚙️ Getting Started
+## Getting Started
 
-### ⚡ Quick start (frontend only)
+### Quick start (frontend only)
 
-The text-to-speech features run entirely in the browser — no setup needed.
+The text-to-speech features run entirely in the browser, so no setup is needed.
 
 1. Clone the repo:
    ```bash
    git clone https://github.com/SUDARSUN-24/Resonance.git
    ```
-2. Open `index.html` in a modern browser. 🌐
-   > 💡 Chrome or Edge recommended for the widest voice selection.
+2. Open `index.html` in a modern browser.
+   > Chrome or Edge recommended for the widest voice selection.
 
-### 🔐 Backend on Netlify (recommended)
+### Backend on Netlify (recommended)
 
 The backend runs automatically on Netlify, with no database to set up. One step is needed to unlock the dashboard:
 
@@ -329,14 +329,14 @@ The backend runs automatically on Netlify, with no database to set up. One step 
 3. **Deploys** → **Trigger deploy** → **Deploy site**.
 4. Visit **`/admin.html`** on your site and log in.
 
-> 💡 Changing `ADMIN_PASSWORD` signs out every existing session. Five wrong passwords lock that visitor out for 15 minutes.
+> Changing `ADMIN_PASSWORD` signs out every existing session. Five wrong passwords lock that visitor out for 15 minutes.
 
-### ☁️ Live site
-Hosted on Netlify at **https://resonancesun.netlify.app** — every push to `main` deploys automatically.
+### Live site
+Hosted on Netlify at **https://resonancesun.netlify.app**. Every push to `main` deploys automatically.
 
 ---
 
-## 🔌 API
+## API
 
 | Endpoint | Access | Purpose |
 | --- | --- | --- |
@@ -369,9 +369,9 @@ Hosted on Netlify at **https://resonancesun.netlify.app** — every push to `mai
 ```
 
 **Rules:**
-- ✅ `voice_type` and `text_input` are required
-- 🎚️ Speed and pitch are clamped to `0.1 – 2.0`
-- ✂️ Text is limited to 1000 characters
+- `voice_type` and `text_input` are required
+- Speed and pitch are clamped to `0.1 – 2.0`
+- Text is limited to 1000 characters
 
 **Response:**
 
@@ -381,36 +381,26 @@ Hosted on Netlify at **https://resonancesun.netlify.app** — every push to `mai
 
 ---
 
-## 🌐 Browser Support
+## Browser Support
 
 | Browser | Support |
 | --- | --- |
-| 🟢 Chrome | ✅ Full (most voices) |
-| 🔵 Edge | ✅ Full (most voices) |
-| 🟠 Firefox | ⚠️ Works, fewer voices |
-| ⚪ Safari | ⚠️ Works, fewer voices |
+| Chrome | Full (most voices) |
+| Edge | Full (most voices) |
+| Firefox | Works, fewer voices |
+| Safari | Works, fewer voices |
 
-> 🔈 Available voices depend on your device and browser.
+> Available voices depend on your device and browser.
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 <div align="center">
 
 ### **Sudasun**
-*Designer & Developer — built RESONANCE from scratch* 🚀
+*Designer & Developer: built RESONANCE from scratch*
 
 [![GitHub](https://img.shields.io/badge/GitHub-SUDARSUN--24-181717?style=for-the-badge&logo=github)](https://github.com/SUDARSUN-24)
-
-</div>
-
----
-
-<div align="center">
-
-⭐ **If you like this project, give it a star!** ⭐
-
-Made with ❤️ and 🎧 by **Sudasun**
 
 </div>
