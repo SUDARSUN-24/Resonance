@@ -9,8 +9,6 @@ Type any text, pick a voice, set the mood, and hear it come alive instantly. �
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
 **[▶ Open the live site](https://resonancesun.netlify.app)**
@@ -135,8 +133,7 @@ Real-time speech synthesis with live controls:
 ### 🎵 More
 - 🏠 **Interactive home** — a voice orb you can talk through, typewriter headline, clickable world greetings, spotlight cards and scroll animations
 - 🎧 **Voice archive** — search, mood filters and ♥ favorites, word-by-word captions, reactive visualizers and 📻 radio mode that plays every voice
-- 💾 **Save requests** — Voice Lab submissions are stored in MySQL through a PHP endpoint
-- 🛠️ **Admin panel** — view, filter, paginate and delete saved requests, with summary stats
+- 💾 **Save requests** — Voice Lab submissions are stored in Netlify Blobs through a Netlify Function
 - 🌌 **Futuristic UI** — Orbitron & Outfit fonts with a fully responsive layout
 
 ---
@@ -153,7 +150,6 @@ Real-time speech synthesis with live controls:
 | 🎙️ `contact.html` | Voice Lab | Text-to-speech generator with an optional on-device HD voice, and request form |
 | 🥁 `lab.html` | Music Lab | Drum machine, chords and four voice tracks, mixed down to a WAV |
 | 📖 `read.html` | Reader | Read any pasted text or .txt file aloud with live word highlighting |
-| 🛠️ `admin.php` | Admin Panel | Manage saved voice requests *(requires PHP + MySQL)* |
 
 ---
 
@@ -165,8 +161,8 @@ Real-time speech synthesis with live controls:
 | 🔊 Audio | Web Speech API (`speechSynthesis` and `SpeechRecognition`), Web Audio API (incl. AudioWorklet), MediaRecorder · optional HD voice: [Kokoro](https://github.com/hexgrad/kokoro) via `kokoro-js` in a Web Worker |
 | 🌏 Text | `Intl.Segmenter` for languages without spaces (Thai, Japanese, Chinese) |
 | 📴 Offline | Service worker, web app manifest |
-| ⚙️ Backend | Netlify Functions (Node.js) · legacy PHP version for XAMPP |
-| 🗄️ Storage | Netlify Blobs · `localStorage` for progress · IndexedDB for saved voice versions · legacy MySQL / MariaDB |
+| ⚙️ Backend | Netlify Functions (Node.js) |
+| 🗄️ Storage | Netlify Blobs · `localStorage` for progress · IndexedDB for saved voice versions |
 | 🔐 Admin | Password login, signed HttpOnly session cookie, lockout after 5 tries |
 | 🧪 Testing | Node's built-in test runner (`node --test`), Lighthouse |
 | ☁️ Hosting | Netlify free plan |
@@ -298,7 +294,7 @@ resonance/
 ├── 404.html            # 🛰️ Custom "signal lost" page
 ├── manifest.webmanifest# 📲 App manifest (name, icons, shortcuts)
 ├── sw.js               # 📴 Service worker (offline cache)
-├── netlify.toml        # ☁️ Netlify headers + hides PHP files
+├── netlify.toml        # ☁️ Netlify headers and redirects
 ├── favicon.svg         # 🎨 App icon (vector)
 ├── icons/              # 🎨 PNG app icons
 ├── og-image.png        # 🔗 Link-preview image
@@ -306,11 +302,7 @@ resonance/
 ├── admin.html          # 🔐 Owner dashboard (Netlify backend)
 ├── netlify/functions/  # ⚙️ API: requests, track, auth, admin
 ├── netlify/lib/        # ⚙️ Shared helpers (storage, auth)
-├── package.json        # 📦 Backend dependency (@netlify/blobs)
-├── admin.php           # 🛠️ Legacy admin panel (XAMPP)
-├── save_request.php    # 🔌 API endpoint: saves a voice request (JSON POST)
-├── db.php              # 🗄️ Database connection (PDO)
-└── setup_db.sql        # Creates resonance_db and the voice_requests table
+└── package.json        # 📦 Backend dependency (@netlify/blobs)
 ```
 
 ---
@@ -339,25 +331,8 @@ The backend runs automatically on Netlify, with no database to set up. One step 
 
 > 💡 Changing `ADMIN_PASSWORD` signs out every existing session. Five wrong passwords lock that visitor out for 15 minutes.
 
-### 🗄️ Legacy setup with PHP + MySQL (XAMPP)
-
-1. 📦 Install a local PHP + MySQL stack such as [XAMPP](https://www.apachefriends.org/).
-2. 📂 Copy the project folder into your web root (XAMPP: `htdocs/resonance`).
-3. ▶️ Start **Apache** and **MySQL**.
-4. 🧾 Open phpMyAdmin and run `setup_db.sql` to create the `resonance_db` database and `voice_requests` table.
-5. 🔑 If your MySQL login isn't `root` with no password, update `DB_USER` and `DB_PASS` in `db.php`.
-6. 🎉 Visit:
-   - Site → `http://localhost/resonance/`
-   - Admin → `http://localhost/resonance/admin.php`
-
-> ⚠️ **Note:** Static hosts like Netlify and GitHub Pages can't run PHP, so saving requests and the admin panel only work on a PHP + MySQL host. On Netlify, `netlify.toml` hides the PHP files so their source isn't publicly readable.
-
 ### ☁️ Live site
 Hosted on Netlify at **https://resonancesun.netlify.app** — every push to `main` deploys automatically.
-
-### 🔒 Securing the legacy admin panel
-
-`admin.php` (XAMPP version only) only opens on the computer running XAMPP; requests from any other device are refused. The Netlify dashboard (`admin.html`) is always password-protected.
 
 ---
 
@@ -374,7 +349,7 @@ Hosted on Netlify at **https://resonancesun.netlify.app** — every push to `mai
 | `DELETE /api/admin/leaderboard?id=…` | Owner only | Remove a leaderboard entry |
 | `DELETE /api/admin/requests?id=…` | Owner only | Delete a request |
 
-### `POST /save_request.php` (legacy) and `POST /api/requests`
+### `POST /api/requests`
 
 **Request body (JSON):**
 
