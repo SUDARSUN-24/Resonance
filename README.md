@@ -11,6 +11,8 @@ Type any text, pick a voice, set the mood, and hear it come alive instantly.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
+[![Tests](https://github.com/SUDARSUN-24/Resonance/actions/workflows/tests.yml/badge.svg)](https://github.com/SUDARSUN-24/Resonance/actions/workflows/tests.yml)
+
 **[Open the live site](https://resonancesun.netlify.app)**
 
 [Screenshots](#screenshots) • [Features](#features) • [How it works](#how-it-works) • [Performance](#performance--lighthouse) • [What I learned](#what-i-learned) • [Getting Started](#getting-started) • [API](#api)
@@ -24,6 +26,16 @@ Type any text, pick a voice, set the mood, and hear it come alive instantly.
 **RESONANCE** is a futuristic voice studio that runs in the browser. Type any text, choose a voice character, language, emotion, speed and pitch, and hear it spoken in real time using the **Web Speech API**. It also reads whole documents aloud, performs multi-voice stories, measures and reshapes your own voice, makes beats you can sing over in the Music Lab, and turns speaking into games: tongue twisters, a world tour of languages and Thai phrase practice, with a leaderboard and challenge links you can send to a friend.
 
 Everything is built with plain HTML, CSS and JavaScript, no framework and no paid services: browser APIs do the audio (plus an optional open-source HD voice that runs on your own device), and a few small Netlify Functions handle the leaderboard and the owner dashboard.
+
+| | |
+| --- | --- |
+| **What it is** | A text-to-speech voice studio, a document reader, a music lab and speaking games, all in the browser |
+| **Live site** | https://resonancesun.netlify.app |
+| **Case study** | https://sudasun.vercel.app/work/resonance |
+| **Stack** | HTML, CSS and JavaScript (no framework, no build step), Web Speech API, Web Audio API, Netlify Functions, Netlify Blobs |
+| **Run it** | Open `index.html` in Chrome or Edge. The backend runs on Netlify, see [Getting Started](#getting-started) |
+| **Tests** | `npm install` then `npm test` (116 tests, Node's built-in test runner). They also run on GitHub Actions for every push |
+| **What I built** | I built all of it myself: the design, every page, the audio code, the Netlify backend and the tests |
 
 ---
 
